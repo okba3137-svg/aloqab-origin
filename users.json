@@ -1,14 +1,24 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T15:58:00Z",
+  "updatedAt": "2026-12-28T22:25:20.885Z",
   "users": [
     {
-      "username": "774357019",
-      "password": "712444712",
+      "username": "demo_user",
+      "password": "CHANGE_ME_BEFORE_UPLOAD",
       "passwordSha256": "",
-      "displayName": "okba",
+      "displayName": "Demo Account",
       "enabled": true,
       "expiryDate": "2027-12-31",
+      "maxDevices": 1,
+      "connectedDevices": []
+    },
+    {
+      "username": "Ali99",
+      "password": "",
+      "passwordSha256": "5994471abb01112afcc18159f6cc74b4f511b99806da59b3caf5a9c173cacfc5",
+      "displayName": "",
+      "enabled": true,
+      "expiryDate": "2027-01-31",
       "maxDevices": 1,
       "connectedDevices": []
     }
