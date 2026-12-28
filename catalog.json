@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T15:58:00Z",
+  "updatedAt": "2026-12-28T22:25:20.885Z",
   "items": [
     {
       "id": 1001,
@@ -13,28 +13,7 @@
         "https://example.com/live/stream.m3u8"
       ],
       "isIframe": false,
-      "description": "Replace with real channels from 02-origin/admin.html (Batch 4)."
-    },
-    {
-      "id": 2001,
-      "type": "series",
-      "subId": "مسلسلات عربية",
-      "isArabic": true,
-      "title": "Sample Series",
-      "poster": "",
-      "season": 1,
-      "isIframe": false,
-      "urls": [
-        "https://example.com/series/s01e01.mp4"
-      ],
-      "episodes": [
-        {
-          "title": "Episode 1",
-          "urls": [
-            "https://example.com/series/s01e01.mp4"
-          ]
-        }
-      ]
+      "description": "Replace with real channels."
     }
   ]
 }
