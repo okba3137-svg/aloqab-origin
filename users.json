@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-28T15:58:00Z",
+  "users": [
+    {
+      "username": "demo_user",
+      "password": "CHANGE_ME_BEFORE_UPLOAD",
+      "passwordSha256": "",
+      "displayName": "Demo Account",
+      "enabled": true,
+      "expiryDate": "2027-12-31",
+      "maxDevices": 1,
+      "connectedDevices": []
+    }
+  ]
+}

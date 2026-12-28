@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "contractVersion": "1.0.0",
+  "hostMode": "static-json",
+  "originName": "Al-Oqab Origin",
+  "updatedAt": "2026-12-28T15:58:00Z",
+  "dataFiles": {
+    "users": "./users.json",
+    "catalog": "./catalog.json",
+    "playlists": "./playlists.json"
+  },
+  "defaults": {
+    "language": "ar",
+    "autoUpdate": true,
+    "m3uCacheTtlHours": 24,
+    "proxyMode": "auto",
+    "customProxyUrl": ""
+  },
+  "flags": {
+    "allowClientM3uSync": true,
+    "allowOfflineCache": true
+  },
+  "notice": ""
+}
